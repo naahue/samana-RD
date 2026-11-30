@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Samaná · 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-locked">
+  <canvas class="spark" data-spark aria-hidden="true"></canvas>
+
+  <div class="gate" data-gate role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <button type="button" class="gate__hit" data-open aria-describedby="gate-hint">
+      <span class="gate__seal" aria-hidden="true"></span>
+      <span id="gate-title" class="gate__to">Para Martu</span>
+      <span id="gate-hint" class="gate__hint">Tocá para abrir</span>
+    </button>
+  </div>
+
+  <section class="splash" id="inicio">
+    <div class="splash__photo" data-parallax>
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2400&q=80" alt="" />
+    </div>
+    <div class="splash__shade"></div>
+    <div class="splash__content">
+      <p class="stamp" data-stamp>NAHUE + MARTU</p>
+      <h1 class="splash__title" aria-label="Samaná">
+        <span>S</span><span>A</span><span>M</span><span>A</span><span>N</span><span>Á</span>
+      </h1>
+      <p class="splash__count"><span data-countdown>0</span><small>días</small></p>
+      <a class="splash__go" href="#pase">Abrir el pase →</a>
+    </div>
+  </section>
+
+  <section class="pass" id="pase">
+    <div class="pass__ticket" data-ticket>
+      <div class="pass__side">
+        <p class="pass__label">Ida</p>
+        <p class="pass__code">EZE</p>
+        <p class="pass__meta">6 mar · 05:35</p>
+      </div>
+      <div class="pass__mid">
+        <span class="pass__plane" aria-hidden="true"></span>
+        <p>533 USD c/u</p>
+      </div>
+      <div class="pass__side pass__side--end">
+        <p class="pass__label">Llega</p>
+        <p class="pass__code">SDQ</p>
+        <p class="pass__meta">12:43</p>
+      </div>
+      <div class="pass__perf" aria-hidden="true"></div>
+      <div class="pass__return">
+        <div>
+          <p class="pass__label">Vuelta</p>
+          <p class="pass__code pass__code--sm">SDQ → EZE</p>
+        </div>
+        <p class="pass__meta">12 mar · 19:23 · +1 04:35</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="money" id="plata">
+    <p class="eyebrow">Queda en el bolsillo</p>
+    <p class="money__left" data-left>$0</p>
+    <p class="money__sub" data-money-sub></p>
+    <div class="money__stack" data-stack></div>
+  </section>
+
+  <section class="reel" id="dias">
+    <div class="reel__head">
+      <p class="eyebrow">La película</p>
+      <p class="reel__hint">Deslizá →</p>
+    </div>
+    <div class="reel__track" data-days></div>
+  </section>
+
+  <section class="board" id="listas">
+    <div class="board__col">
+      <p class="eyebrow">Pendiente</p>
+      <div data-pending></div>
+    </div>
+    <div class="board__col">
+      <p class="eyebrow">Antes</p>
+      <div data-pretrip></div>
+    </div>
+    <div class="board__col">
+      <p class="eyebrow">Valija</p>
+      <div data-packing></div>
+    </div>
+  </section>
+
+  <footer class="end">
+    <p>Nahue + Martu · 2027</p>
+    <button type="button" data-reset>reset</button>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
